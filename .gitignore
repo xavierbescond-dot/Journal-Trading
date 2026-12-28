@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.tradeviz.db
+tradeviz.db
+.streamlit/
